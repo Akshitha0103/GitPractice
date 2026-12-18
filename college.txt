@@ -1,0 +1,4 @@
+College Student Management Project
+
+This project stores student details.
+Git helps track project changes.
